@@ -24,12 +24,15 @@ Before joining Georgia Tech, I was a postdoctoral researcher at [Stanford](https
 
 My group is building the foundation of AI to read, write, and measure biology:
 <ul>
-  <li> opening up protein foundation models to learn what they know</li>
+  <li> navigating combinatorial search spaces for functional designs</li>
+  <li> opening up biological foundation models to learn what they know</li>
   <li> fast, controllable generation of sequences and molecules</li>
   <li> sensing/imaging more of the molecular world from fewer measurements</li>
-  <li>  safe and secure AI agents that propose scientific hypotheses</li>
+  <li>  safe, secure, and reliable AI agents for science discvoery</li>
 </ul>
-If you love machine learning, algorithms, inverse problems, and useful theory, you don't need a biology background to join the group. Watch my talks here:
+If you are excited about AI that interacts with the physical world to make discoveries, join us in developing the algorithms, theory, systems, and inverse methods behind it.
+
+Watch my talks here:
 
 <ul>
 <li> (2026) Three Faces of Sparsity in AI for Proteins:  <a href='https://stanford.zoom.us/rec/share/pIChAgqXnH7NZDy5SDTXY9uBUOfYSBKIZ3inUXeNousjUaXQxha-QPcNREWXeXc.MAwBfuUza6bGzkzd'>Stanford AI+Biomedicine Seminar</a> (Pass: M+pg%s8c)</li>
